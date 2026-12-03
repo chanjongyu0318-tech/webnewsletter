@@ -15,3 +15,8 @@
 ## 파일 구성
 - `index.html` : 소식지 본문
 - `.nojekyll` : GitHub Pages가 파일을 그대로 게시하도록 하는 빈 파일
+
+## 메신저 미리보기(텔레그램·카카오톡 등)
+- 링크 미리보기용 태그와 `og-image.jpg`가 포함되어 있습니다.
+- 주소: https://chanjongyu0318-tech.github.io/webnewsletter/
+- 텔레그램에서 이전 미리보기가 남아 있으면 @WebpageBot에 링크를 보내 갱신하세요.
